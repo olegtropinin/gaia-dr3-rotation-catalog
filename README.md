@@ -1,5 +1,7 @@
 # Rotation periods and spin senses of asteroids from Gaia DR3 sparse photometry
 
+> **A newer catalogue is available.** [gaia-dr4-periods](https://github.com/olegtropinin/gaia-dr4-periods) (DOI [10.5281/zenodo.25656767](https://doi.org/10.5281/zenodo.25656767)) gives 25,299 high-confidence periods from Gaia DR4 and supersedes the periods below. It has not been peer reviewed.
+
 Status: **released v1.1.x**, DOI [10.5281/zenodo.23638281](https://doi.org/10.5281/zenodo.23638281) (all versions). Manuscript submitted to Planetary and Space Science (PSS-D-26-00341; revised after Icarus declined it for novelty; source in `paper/pss/`). This is version 3 of the method first piloted in
 [gaia-asteroid-periods](https://github.com/olegtropinin/gaia-asteroid-periods) (600 asteroids; the RNAAS
 note AAS82759 was declined on 2026-10-28). It now runs on every numbered asteroid with at least 25 Gaia DR3 transits.
